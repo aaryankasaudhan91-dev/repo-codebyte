@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="MentO IntellO: Shows your skill gaps and a possible path to your target role." width="100%" />
+</p>
+
 # MentO IntellO
 
 A career mentorship dashboard. Enter your current role, target role and skills to see your skill gaps and a possible career path.
